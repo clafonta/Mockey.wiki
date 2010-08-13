@@ -1,0 +1,19 @@
+Things you'll need before you get the code:
+* Ant 1.7
+* Tomcat 5 or greater
+* JDK 1.6
+
+After the above are installed and can run properly, download Mockey and build it.
+
+<pre>
+<code>
+> git clone git@github.com:clafonta/Mockey.git
+> cd Mockey
+> ant dist
+> cd dist
+</code>
+</pre>
+
+If successful, check Mockey's *dist* directory and you'll find a *Mockey.war* file. Drop it in your __tomcat_home__\webapps directory and start Tomcat (e.g. __tomcat_home__\startup.bat) and hit the URL *http://localhost:8080/Mockey*. 
+
+Success?
