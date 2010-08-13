@@ -1,1 +1,18 @@
-Welcome to the Mockey wiki!
+h1. What is Mockey?
+
+It's a Java web application, a .war file that runs in a servlet container. It was built to help reduce the constraints of working with services, services being other applications your app may be interacting with over http/https. 
+
+h2. How Do I Use Mockey?
+
+Point your application to Mockey and then point Mockey to the 3rd party application. With Mockey in the middle, it will capture all the messages being exchanged between applications. After enough messages have been captured, make Mockey the end-point and explicitly tell it what messages to return. 
+
+The cool thing is, you no longer need the 3rd party to run your code. 
+
+h2. When Would I Consider Using Mockey? 
+
+Here are a few reasons that made us build this thing: 
+
+# *Can't reach the service*. Your application consumes a web service but the web service is not reachable via the corporate proxy servers. 
+# *Dynamic flows*. Depending on the data being consumed, you want to test all your flows but the service provider doesn't have all possible scenarios you need to test your application. 
+# *Sandbox*. The service you're consuming isn't always available, e.g. a development or testing service. Or, the service data state is unknown. 
+# *Message inspection*. The application is not working properly. Is it you or the 3rd party? 
