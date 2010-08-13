@@ -6,7 +6,7 @@ h2. How Do I Use Mockey?
 
 Point your application to Mockey and then point Mockey to the 3rd party application. With Mockey in the middle, it will capture all the messages being exchanged between applications. After enough messages have been captured, make Mockey the end-point and explicitly tell it what messages to return. 
 
-The cool thing is, you no longer need the 3rd party to run your code. 
+The cool thing is, you no longer need the 3rd party to be available to develop and test your code. 
 
 h2. When Would I Consider Using Mockey? 
 
