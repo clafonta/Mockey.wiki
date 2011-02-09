@@ -15,7 +15,8 @@ h2. When Would I Consider Using Mockey?
 
 Here are a few reasons that made us build this thing: 
 
-# *Can't reach the service*. Your application consumes a web service but the web service is not reachable via the corporate proxy servers. 
+# Client heavy application development. Examples like single page apps in HTML with lots of JavaScript or native application development like iOS or Android. Mockey could be your sandbox, representing your production or QA server environment.
+# Consuming 3rd party web services. A web service can change state or be temporarily unreachable or unstable. 
 # *Dynamic flows*. Depending on the data being consumed, you want to test all your flows but the service provider doesn't have all possible scenarios you need to test your application. 
 # *Sandbox*. The service you're consuming isn't always available, e.g. a development or testing service. Or, the service data state is unknown. 
 # *Message inspection*. The application is not working properly. Is it you or the 3rd party? 
