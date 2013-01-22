@@ -1,6 +1,5 @@
 Things you'll need before you get the code:
 * Ant 1.7
-* Tomcat 5 or greater
 * JDK 1.6
 
 After the above are installed and can run properly, download Mockey and build it.
