@@ -1,6 +1,6 @@
 h1. What is Mockey?
 
-It's a Java web application, a *.war* (_or executable *.jar*_) file that runs in a servlet container. It was built to help reduce the constraints of working with services, services being other applications your app may be interacting with over http/https. 
+It's a "_I consume web services and I need to see what Develop/Test_" My Application development and testing tool (OK, it's written in Java, but you shouldn't care). It was built to help reduce the constraints of working with services, services being other applications your app may be interacting with over http/https. 
 
 For more insight on its purpose, read [[http://blog.rufiao.com/2009/08/impersonator-pattern/]] and [[http://www.martinfowler.com/bliki/SelfInitializingFake.html
 ]]
