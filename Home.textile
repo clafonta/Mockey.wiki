@@ -9,7 +9,7 @@ h2. How Do I Use Mockey?
 
 Here are some videos: 
 * Intro to Mockey [[https://vimeo.com/58502864]]
-* Working with Mockey Services set to Dynamic 
+* Working with Mockey Services set to Dynamic [[https://vimeo.com/58505296]]
 
 Point your application to Mockey and then point Mockey to the 3rd party application. With Mockey in the middle, it will capture all the messages being exchanged between applications. After enough messages have been captured, make Mockey the end-point and explicitly tell it what messages to return. 
 
