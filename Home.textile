@@ -4,9 +4,6 @@ It's for people who think "_I consume web services and I need to see what My App
 
 Mockey was built to help reduce the constraints of working with services, services being other applications your app may be interacting with over http/https. 
 
-For more insight on its purpose, read [[http://blog.rufiao.com/2009/08/impersonator-pattern/]] and [[http://www.martinfowler.com/bliki/SelfInitializingFake.html
-]]
-
 h2. How Do I Use Mockey?
 
 Here are some videos: 
