@@ -1,4 +1,5 @@
-Prerequisites
+h1. Prerequisites
+
 Things you'll need before you get the code:
 * Ant 1.7+
 * JDK 1.6+
@@ -15,3 +16,40 @@ After the above are installed and can run properly, download Mockey and build it
 </pre>
 
 With "Ant":http://ant.apache.org/, run 'ant dist' target will build you a .war file and an executable .jar file. Good luck. 
+
+h1. Definitions Location
+
+The location where Mockey read/writes depends whether running the executable .jar file (which contains Jetty) or using the .war file in your instance of Jetty or Tomcat. 
+
+h2. Executable Jar File
+
+Run the following: 
+
+<pre>
+java -jar Mockey.jar 
+</pre>
+
+Mockey will read/write from the directory it's being started from. 
+
+
+<pre>
+java -jar Mockey.jar -l /Users/somelocation/tmp
+</pre>
+
+Mockey will read/write from this directory. 
+
+h2. Running Tomcat with Mockey.war
+
+By default, Mockey will read/write from within Tomcat's location. Example:
+
+<pre>
+/Users/yourusername/Downloads/apache-tomcat-8.0.36
+</pre>
+
+To override the default location, do the following:
+
+<pre>
+export JAVA_OPTS="-DmockeyDefinitionsRepoHome=/Users/yourusername/tmp"
+</pre>
+
+..then start Tomcat. 
