@@ -1,6 +1,6 @@
 For those who don't have an Ant/JVM build environment, here are prebuilt war/jar(s):
  
-June 2016
+Sept 18th, 2016
 
 Executable jar file (contains Jetty):
 * https://s3-us-west-1.amazonaws.com/mockeybuilds/Mockey.jar
